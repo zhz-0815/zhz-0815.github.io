@@ -22,11 +22,11 @@ const interests=[
 [t('多模态目标检测','Multimodal object detection'),t('在低照度、雾霾等条件下评估各模态的质量，结合多光谱视频的时空信息，提升微小目标与未知目标的检测能力。','I assess modality quality in low light and haze and model multispectral video across space and time to detect small and unknown objects.')],
 [t('跨视角目标定位','Cross-view localization'),t('匹配无人机与卫星影像中的跨模态特征，结合空间几何约束与语义关联，减小视角和尺度变化对定位精度的影响。','I match drone and satellite imagery using geometry and semantic relationships to localize objects across viewpoints and scales.')]]
 const papers=[
-['PR · 2026','Degradation-Conditioned Hierarchical Mixture-of-Experts for Robust Infrared-Visible Object Detection','Zhang H, Yang Y, Cong B','Pattern Recognition'],
-['ESWA · 2026','HSFCNet: Hierarchical Spatial-Frequency Collaborative Network for Multimodal Remote Sensing Semantic Segmentation','Wang F, Yang Y, Zhang H','Expert Systems with Applications, 134594'],
+['Pattern Recognition · 2026','Degradation-Conditioned Hierarchical Mixture-of-Experts for Robust Infrared-Visible Object Detection','Zhang H, Yang Y, Cong B','Pattern Recognition'],
+['Expert Systems with Applications · 2026','HSFCNet: Hierarchical Spatial-Frequency Collaborative Network for Multimodal Remote Sensing Semantic Segmentation','Wang F, Yang Y, Zhang H','Expert Systems with Applications, 134594'],
 ['Neurocomputing · 2026','Segmentation guided edge enhanced teacher-student for industrial anomaly detection','Yang Y, Li C, Zhang H','Neurocomputing, 133391'],
 ['Neurocomputing · 2026','WAMNet: Wavelet-enhanced asymmetric mamba network for semantic segmentation of multimodal remote sensing images','Wang F, Yang Y, Zhang H','Neurocomputing, 133665'],
-['TGRS · 2025','CESFusion: Cross-frequency enhanced spatial–spectral fusion network for hyperspectral and multispectral image fusion','Zhang H, Yang Y, Li C','IEEE Transactions on Geoscience and Remote Sensing, 63, 1–15'],
+['IEEE Transations on Geoscience and Remote Sensing· 2025','CESFusion: Cross-frequency enhanced spatial–spectral fusion network for hyperspectral and multispectral image fusion','Zhang H, Yang Y, Li C','IEEE Transactions on Geoscience and Remote Sensing, 63, 1–15'],
 ['JSTARS · 2025','DCANet: A dual-branch cross-scale feature aggregation network for remote sensing image semantic segmentation','Yang Y, Wang F, Zhang H','IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 18, 15958–15971'],
 ['ICME · 2024','DA-LGNet: Enhancing spatial-spectral feature representation with dual-attention local-general network for Hyperspectral images and Multispectral images Fusion','Zhang H, Yang Y, Jing Z','IEEE International Conference on Multimedia and Expo, 1–6 · CCF-B'],
 ['TCE · 2024','Digitalization of 3-D human bodies: a survey','Yang Y, Zhang H, Fernández A B','IEEE Transactions on Consumer Electronics, 70(1), 3152–3166'],
